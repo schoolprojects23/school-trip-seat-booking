@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Trip Seat Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>🚌 School Trip Seat Booking</h1>
+      <p>Pick a trip, book your seat, and see how many seats are left.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>1. Choose a trip</h2>
+      <div id="trips" class="trips"></div>
+    </section>
+
+    <section id="trip-panel" hidden>
+      <h2>2. Book a seat — <span id="trip-title"></span></h2>
+      <form id="book-form" class="card form" autocomplete="off">
+        <label>Student name <input id="name" required placeholder="e.g. Sara Ahmed"></label>
+        <label>Student ID <input id="sid" required placeholder="e.g. 1001"></label>
+        <label>Class <input id="cls" placeholder="e.g. 2/2"></label>
+        <button type="submit">Book seat</button>
+      </form>
+      <p id="message" class="message" role="status"></p>
+
+      <div class="lists">
+        <div class="card">
+          <h3>Booked seats <span id="booked-count" class="pill"></span></h3>
+          <ol id="booked"></ol>
+        </div>
+        <div class="card">
+          <h3>Waiting list <span id="waiting-count" class="pill"></span></h3>
+          <ol id="waiting"></ol>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="export" class="secondary" type="button">Download passenger list (CSV)</button>
+        <button id="reset" class="secondary danger" type="button">Reset demo data</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">School Trip Seat Booking v1.0.0 · Data is saved in this browser only.</footer>
+
+  <script src="booking.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
