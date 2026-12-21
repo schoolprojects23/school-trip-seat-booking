@@ -1,0 +1,9 @@
+{
+  "name": "school-trip-seat-booking",
+  "version": "1.0.0",
+  "description": "Book seats on a school trip bus, with a waiting list when the bus is full.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
